@@ -21,6 +21,7 @@ Tools that support multiple creative formats in one place.
 
 - ⭐ [TaleForge](https://www.tale-forge.com) - Free creative writing platform with book, manga/webtoon, and screenplay editors. Includes marketplace, offline PWA, 10 languages. The most complete free option for multi-format creators.
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) - Popular writing app for long-form content. $49 one-time.
+- [Quarry](https://thestoryshack.com/writer/) - Write novels, screenplays and branching stories with a shared set of character and location notes.
 - [Atticus](https://www.atticus.io/) - Write, format, and publish. $147 one-time.
 
 ## Book Writing Software
